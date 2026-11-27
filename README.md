@@ -1,40 +1,68 @@
-# Hi, I’m **Jay (he/they)** 👋
+# Hi, I'm Jay (he/they) 👋
 
-I’m a UX + product-minded designer and consultant who loves building thoughtful, human-centered tools and finding ways to bridge design and development to create better experiences.
+### Product Designer & Engineer | Educator | Creative Technologist
 
-Since 2020, I’ve worked with startups, small teams, and mission-driven organizations across healthcare, education, sustainability, and community-focused spaces. My work often sits at the intersection of UX, systems thinking, frontend implementation, backend architecture, automation, and product strategy.
+**Making complex systems feel human.**
 
-By day, I’m a **high school Game Programming teacher**, where I help students learn Python, JavaScript, and the fundamentals of interactive systems through games and creative projects. Teaching has made me a stronger designer, communicator, and systems thinker. I spend a lot of time thinking about clarity, accessibility, motivation, and how people actually learn and use things.
+I'm a Chicago-based product designer and engineer who enjoys turning complex problems into accessible, intuitive, and maintainable experiences. My background in programming, fine art, UX design, and education shapes how I approach both the products I build and the systems that power them.
 
-My long-term focus is **user experience, product design, and product engineering**, especially work that is mission-driven or socially meaningful. I’m especially passionate about:
+Since 2020, I've partnered with startups, small teams, and mission-driven organizations to take products from research and strategy through design, development, and deployment. I enjoy working across the entire product lifecycle, from understanding the problem to architecting and implementing the solution.
 
-- LGBTQ+ equity and inclusive design  
-- Education and learning tools  
-- Sustainability and climate-focused work  
-- Designing systems that reduce friction and support real people  
+I'm also a high school computer science and game programming teacher, helping students build confidence in Python, JavaScript, and creative problem-solving. Teaching continually challenges me to think more deeply about accessibility, feedback, motivation, and how people interact with complex systems.
 
-I enjoy working across disciplines and increasingly use code as part of my design process, whether that means prototyping interactions, building frontend experiences, architecting backend systems, automating workflows, or creating tools that help teams move faster and make better decisions.
+## What I build
 
-On GitHub, you’ll mostly find:
-- full stack product builds  
-- automation and workflow tools  
-- frontend and backend experiments  
-- custom CMS and admin systems  
-- AI-assisted tooling and prototypes  
-- learning projects and creative technical explorations  
-- systems designed around real user and business needs  
+My repositories reflect a mix of professional work, independent product development, technical experiments, and things I build simply because they're fun.
 
-A lot of my work lives in the space between design and engineering. I love figuring out how thoughtful UX, technical systems, accessibility, data, and experimentation can work together to create more useful and meaningful products.
+- **Full-stack applications:** Human-centered products built around real user needs.
+- **Modular architecture:** Reusable components, application-agnostic modules, and extensible systems.
+- **Automation and developer tools:** Data pipelines, scraping tools, GitHub Actions, and workflow automation.
+- **AI-enabled experiences:** Human-in-the-loop workflows, intelligent tooling, and AI-assisted development systems.
+- **Learning technologies:** Adaptive learning, mastery-based progression, and interactive educational tools.
+- **Creative coding and games:** Interactive experiences, game mechanics, and playful technical experiments.
+- **Content and administrative systems:** Custom CMS platforms and tools that empower nontechnical users.
 
-I’m always open to collaborating, learning in public, and shipping things that don’t have to be perfect to be valuable.
+## How I approach building
+
+- **Human-centered by design:** Start with people, not technology.
+- **Accessibility from the start:** Treat inclusive design as a foundational requirement.
+- **Systems thinking:** Understand how the interface, data, architecture, and workflows influence one another.
+- **Build for reuse:** Favor modularity, clear contracts, separation of concerns, and maintainable architecture.
+- **Test what matters:** Use test-driven development, deterministic logic, and validation to build reliable systems.
+- **Intentional AI integration:** Leverage AI to accelerate development while retaining human judgment, technical accountability, and ownership.
+- **Document decisions:** Make systems understandable to the people who will build on them next.
+
+## Languages, frameworks & tools
+
+**Languages:** Python, JavaScript, TypeScript, HTML, CSS, SQL, C#
+
+**Development:** React, Tailwind CSS, Supabase, Playwright, Google Apps Script
+
+**Engineering practices:** Git, GitHub Actions, test-driven development, automated testing, modular architecture, technical documentation
+
+**Design & research:** Figma, Miro, Adobe Creative Cloud
+
+**AI-assisted development:** Claude Code, ChatGPT, Cursor, GitHub Copilot
+
+## What I'm passionate about
+
+- LGBTQ+ equity, accessibility, and inclusive technology
+- Expanding access to STEM and computer science education
+- Sustainability and climate-focused innovation
+- Human-centered AI and responsible automation
+- Tools that empower people to create, learn, and solve problems
+- Making technology easier to understand, use, and maintain
+
+I believe good products should be as thoughtfully engineered as they are designed. I also believe not everything needs to solve a major problem. Sometimes the best reason to build something is curiosity, creativity, or the opportunity to learn something new.
+
+I'm always open to collaborating, experimenting, learning in public, and building meaningful things with good people.
 
 ---
 
-### Find me around the internet
+## Find me around the internet
 
-- 🌐 Portfolio: [jayfox.design](https://www.jayfox.design)
-- 💼 LinkedIn: [linkedin.com/in/jayfoxdesigner](https://www.linkedin.com/in/jayfoxdesigner)
-- 🧪 CodePen: [codepen.io/jalex929](https://codepen.io/jalex929)
-- 📫 Email: jay@jayfox.design
+- 🌐 **Portfolio:** [jayfox.design](https://www.jayfox.design)
+- 💼 **LinkedIn:** [linkedin.com/in/jayfoxdesigner](https://www.linkedin.com/in/jayfoxdesigner)
+- 📫 **Email:** [jay@jayfox.design](mailto:jay@jayfox.design)
 
 Thanks for stopping by!
